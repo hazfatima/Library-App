@@ -4,22 +4,22 @@ A simple command-line app written in Python to manage a small book store's inven
 
 ## Features
 
-- Add, update, delete and list books
-- Search books by title or author
-- Sell books (stock is reduced automatically and the sale amount is recorded)
-- Sales report with total sales and current stock value
-- Data saved in a local SQLite database, so records persist between runs
+* Add, update, delete and list books
+* Search books by title or author
+* Sell books (stock is reduced automatically and the sale amount is recorded)
+* Sales report with total sales and current stock value
+* Data saved in a local SQLite database, so records persist between runs
 
 ## Tech Used
 
-- Python 3
-- SQLite (built-in `sqlite3` module, no extra installs needed)
+* Python 3
+* SQLite (built-in `sqlite3` module, no extra installs needed)
 
 ## How to Run
 
 ```bash
-git clone https://github.com/hazfatima/bookstore-app.git
-cd bookstore-app
+git clone https://github.com/hazfatima/Library-App.git
+cd Library-App
 python bookstore.py
 ```
 
@@ -45,13 +45,14 @@ Choose an option: 2
 
 ## Database Tables
 
-| Table   | Columns                                      |
-|---------|----------------------------------------------|
-| `books` | id, title, author, price, quantity           |
-| `sales` | id, book_id, quantity, amount, sold_at       |
+|Table|Columns|
+|-|-|
+|`books`|id, title, author, price, quantity|
+|`sales`|id, book\_id, quantity, amount, sold\_at|
 
 ## Possible Improvements
 
-- Add a GUI (Tkinter) or web interface (Flask)
-- Export reports to CSV
-- Add customer records and invoices
+* Add a GUI (Tkinter) or web interface (Flask)
+* Export reports to CSV
+* Add customer records and invoices
+
